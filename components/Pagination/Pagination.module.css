@@ -1,0 +1,67 @@
+.pagination {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 24px 0 32px;
+    text-align: center;
+}
+
+.paginationAddon {
+    padding-left: 8px;
+    margin: 0 4px;
+}
+
+.paginationInfo {
+    font-size: 14px;
+    color: var(--color-muted);
+    line-height: 24px;
+    text-align: center;
+}
+
+.pageSelect {
+    display: inline-flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 16px;
+    background: var(--color-bg);
+    color: var(--color-dark);
+    font-size: 16px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    text-align: center;
+    cursor: pointer;
+    gap: 8px;
+    min-width: 110px;
+    justify-content: center;
+}
+
+.pageBtnGroup {
+    display: inline-flex;
+    border-radius: var(--radius);
+}
+
+.pageBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 40px;
+    padding: 0 16px;
+    background: transparent;
+    color: var(--color-dark);
+    font-size: 16px;
+    font-weight: 500;
+    border: 1px solid var(--color-dark);
+    cursor: pointer;
+    opacity: 0.4;
+}
+
+.pageBtn:first-child {
+    border-radius: var(--radius) 0 0 var(--radius);
+}
+
+.pageBtn:last-child {
+    border-radius: 0 var(--radius) var(--radius) 0;
+    border-left: none;
+}

@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+/* ── Reset & Base ──────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: 'National 2';
+  src: local('National 2'), local('Helvetica Neue'), local('Helvetica');
+}
+
+@theme {
+  --color-sm-dark: #333e48;
+  --color-sm-muted: #6b787f;
+  --color-sm-border: #d0d2d3;
+  --color-sm-bg: #ffffff;
+  --color-sm-bg-alt: #f7f8fa;
+  --color-sm-green: #00bf6f;
+  --color-sm-green-light: #adebd1;
+  --color-sm-yellow: #f9be00;
+  --color-sm-gray-badge: #edeeee;
+  --color-sm-pink: #ebc7d7;
+  --radius-sm: 4px;
+  --radius-sm-lg: 24px;
+}
+
+:root {
+  --font: "National 2", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --color-dark: #333e48;
+  --color-muted: #6b787f;
+  --color-border: #d0d2d3;
+  --color-bg: #ffffff;
+  --color-bg-alt: #f7f8fa;
+  --color-green: #00bf6f;
+  --color-green-light: #adebd1;
+  --color-yellow: #f9be00;
+  --color-gray-badge: #edeeee;
+  --color-pink: #ebc7d7;
+  --radius: 4px;
+  --radius-lg: 24px;
+}
+
+body {
+  font-family: var(--font);
+  font-size: 16px;
+  color: #000;
+  background: var(--color-bg);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font);
+}
+
+input {
+  font-family: var(--font);
+}

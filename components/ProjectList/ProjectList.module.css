@@ -1,0 +1,164 @@
+.surveyListItem {
+    display: grid;
+    align-items: center;
+    border-bottom: 1px solid var(--color-border);
+    padding: 12px 0 8px;
+}
+
+.surveyRow {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: 24px 98px 1fr 192px 176px 12px 48px;
+    align-items: center;
+    padding: 12px 24px 8px;
+}
+
+/* Checkbox */
+.checkboxWrapper {
+    display: inline-flex;
+    width: 24px;
+    height: 24px;
+    position: relative;
+}
+
+.checkboxNative {
+    position: absolute;
+    opacity: 0;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.checkboxFaux {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.checkboxNative:checked+.checkboxFaux {
+    background: var(--color-green);
+    border-color: var(--color-green);
+}
+
+/* Status badge */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    height: 24px;
+    padding: 0 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-dark);
+    white-space: nowrap;
+    border-radius: var(--radius);
+}
+
+.badgeDraft {
+    background: var(--color-gray-badge);
+}
+
+.badgeOpen {
+    background: var(--color-green-light);
+}
+
+/* Survey info */
+.surveyInfo {
+    display: grid;
+    gap: 4px;
+    align-self: start;
+}
+
+.surveyTitleLink {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-dark);
+    line-height: 24px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+
+.surveyTitleLink:hover {
+    text-decoration: underline;
+}
+
+.surveyMeta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 24px;
+    margin-top: 4px;
+}
+
+.surveyDate {
+    white-space: nowrap;
+}
+
+/* Project badge column */
+.projectBadge {
+    display: grid;
+    grid-template-columns: 24px auto;
+    gap: 4px;
+    align-items: start;
+}
+
+.projectBadgeIcon {
+    width: 16px;
+    height: 16px;
+    margin-top: 4px;
+}
+
+.projectBadgeText {
+    font-size: 16px;
+    color: var(--color-dark);
+    line-height: 24px;
+}
+
+.projectBadgeText b {
+    font-weight: 500;
+}
+
+/* Action column */
+.surveyActionBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 32px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-dark);
+    background: transparent;
+    border: 1px solid var(--color-dark);
+    border-radius: var(--radius);
+}
+
+.surveyActionBtn:hover {
+    background: var(--color-bg-alt);
+}
+
+/* Menu dots */
+.menuDotsBtn {
+    background: none;
+    border: none;
+    padding: 1px 6px 1px 16px;
+    cursor: pointer;
+}
+
+.menuDotsBtn:hover svg {
+    fill: #000;
+}
+
+.statusCell {
+    justify-self: center;
+}

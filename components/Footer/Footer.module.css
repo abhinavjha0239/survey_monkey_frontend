@@ -1,0 +1,121 @@
+.footer {
+    width: 100%;
+    padding: 48px 0;
+    background: #ffffff;
+    color: #333e48;
+    font-size: 14px;
+    position: relative;
+    z-index: 99;
+}
+
+.footerContainer {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.footerLanguage {
+    margin-bottom: 24px;
+}
+
+.langBtnGroup {
+    display: inline-flex;
+    border-radius: 4px;
+}
+
+.langBtn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    height: 32px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 4px 0 0 4px;
+    white-space: nowrap;
+    transition: all 0.15s;
+    cursor: pointer;
+    background: #ffffff;
+    color: #333e48;
+    border: 1px solid #333e48;
+    border-right: none;
+}
+
+.langBtn:hover {
+    background: #f7f8fa;
+}
+
+.langCaret {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 31px;
+    height: 32px;
+    padding: 0 8px;
+    background: #ffffff;
+    color: #333e48;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid #333e48;
+    border-radius: 0 4px 4px 0;
+    border-left: none;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.langCaret:hover {
+    background: #f7f8fa;
+}
+
+.footerLinks {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0;
+    margin: 0 0 24px;
+}
+
+.footerLinks li {
+    display: inline-flex;
+    align-items: center;
+    color: #6b787f;
+    font-size: 14px;
+    margin-right: 16px;
+    margin-bottom: 4px;
+}
+
+.footerLinks a {
+    color: #6b787f;
+    transition: color 0.15s;
+    text-decoration: none;
+}
+
+.footerLinks a:hover {
+    color: #00bf6f;
+    text-decoration: underline;
+}
+
+.bullet {
+    margin-left: 16px;
+    color: #6b787f;
+}
+
+.copyright {
+    color: #6b787f;
+}
+
+.footerSeals {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.seal {
+    display: flex;
+    align-items: center;
+}
+
+.sealImg {
+    display: block;
+}

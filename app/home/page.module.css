@@ -1,0 +1,27 @@
+.mainWrapper {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    min-height: calc(100vh - 56px);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.contentArea {
+    border-left: 1px solid var(--color-border);
+    padding: 0 32px;
+}
+
+/* Feedback Tab */
+.feedbackTab {
+    position: fixed;
+    right: 0;
+    bottom: 40%;
+    padding: 7px 10px 14px;
+    background: var(--color-muted);
+    color: #fff;
+    font-size: 14px;
+    line-height: 25px;
+    border-radius: var(--radius) var(--radius) 0 0;
+    transform: rotate(-90deg) translateX(50%);
+    transform-origin: right bottom;
+    z-index: 50;
+}
